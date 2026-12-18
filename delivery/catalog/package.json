@@ -15,5 +15,10 @@
     "url": "https://git-codecommit.ap-northeast-1.amazonaws.com/v1/repos/catalog"
   },
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "overrides": {
+    "request": {
+      "form-data": "2.5.6"
+    }
+  }
 }
